@@ -1,0 +1,17 @@
+{
+  "name": "res-fact-checking-source-triangulation",
+  "displayName": "Rigorous Fact-Checking via Primary Source Triangulation (Kiểm chứng thông tin chặt chẽ qua tam giác hóa nguồn gốc)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-fact-checking-source-triangulation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Rigorous Fact-Checking via Primary Source Triangulation | Kiểm chứng thông tin chặt chẽ qua tam giác hóa nguồn gốc - Xác minh tuyên bố thực tế",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-fact-checking-source-triangulation (Kiểm chứng thông tin chặt chẽ qua tam giác hóa nguồn gốc) to my current task",
+    "Validate inputs and checklist for res-fact-checking-source-triangulation"
+  ]
+}
